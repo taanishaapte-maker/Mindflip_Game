@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindFlip - Memory Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MindFlip<span>.</span></h1>
+        <p>Train your brain. Match the pairs.</p>
+    </header>
+
+    <main class="container">
+
+        <div class="top-bar">
+            <div class="stat">
+                <small>TIME</small>
+                <h2 id="timer">00:00</h2>
+            </div>
+
+            <div class="stat">
+                <small>MOVES</small>
+                <h2 id="moves">0</h2>
+            </div>
+
+            <div class="stat">
+                <small>MATCHED</small>
+                <h2 id="matched">0 / 8</h2>
+            </div>
+        </div>
+
+        <div class="controls">
+            <select id="difficulty">
+                <option value="8">Easy - 8 pairs</option>
+                <option value="10">Medium - 10 pairs</option>
+                <option value="12">Hard - 12 pairs</option>
+            </select>
+
+            <button id="restart">New Game ↻</button>
+        </div>
+
+        <div id="game-board" class="game-board"></div>
+
+        <div id="message" class="message">
+            Find all matching pairs to win!
+        </div>
+
+        <div id="win-screen" class="win-screen hidden">
+            <div class="win-card">
+                <h2>🎉 You Won!</h2>
+                <p id="result"></p>
+                <button id="play-again">Play Again</button>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        Made with using HTML, CSS & JavaScript
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
